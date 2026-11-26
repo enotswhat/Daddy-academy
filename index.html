@@ -25,16 +25,64 @@ Burnt orange #bd5a22 | Antique gold #b89552 | Deep purple #70408c */
 .shield.large span:last-child{font-size:85px;top:117px;left:110px}
 @media(max-width:620px){.hero-inner{min-height:570px;padding-bottom:110px}.hero::before{background:linear-gradient(90deg,#080808e8,#08080888)}.hero-controls{right:18px;bottom:15px}}
 @media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Editorial campus redesign — original course copy and shield retained */
+:root{--bg:#17191d;--panel:#22252b;--panel2:#292d34;--line:#44464b;--accent:#b89552;--accentdark:#b89552;--cream:#f1e8da}
+body{background:#17191d}
+header{background:#17191df0;border-bottom-color:#45413a}
+.nav{min-height:78px}
+.hero-inner{grid-template-columns:1fr .65fr;min-height:700px}
+.hero h1{font-size:clamp(70px,9vw,130px);letter-spacing:-.06em}
+.hero::before{background:linear-gradient(90deg,#101216eb 0%,#101216b8 51%,#1012166b 100%)}
+.section{border-bottom-color:#383a40}
+.region-section{background:#17191d;padding:80px 0 60px;overflow:hidden}
+.region-grid{display:grid;grid-template-columns:.8fr 1.4fr;align-items:center;gap:24px}
+.region-map svg{display:block;width:100%;height:auto}
+.region-copy h2{max-width:370px}
+#catalog{background:#1b1d22}
+#catalog .row{margin-bottom:28px}
+#catalog .courses{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 2px 34px;align-items:stretch;scrollbar-color:var(--accent) #25282c}
+#catalog .course-tile{flex:0 0 185px;min-height:360px;max-height:520px;overflow:hidden;scroll-snap-align:start;position:relative;justify-content:flex-end;gap:9px;padding:22px 17px;border-radius:0;border:1px solid #55534c;background:linear-gradient(165deg,#2b2d33,#18191d);transition:flex-basis .28s,border-color .2s,background .2s;cursor:pointer}
+#catalog .course-tile:hover,#catalog .course-tile:focus-within,#catalog .course-tile.expanded{flex-basis:310px;border-color:var(--accent);background:linear-gradient(150deg,#39332b,#1c1d22)}
+#catalog .course-icon{font-size:54px;line-height:1;color:var(--accent);font-family:Georgia,serif;position:absolute;top:38px;left:24px}
+#catalog .card h3{font-size:24px;line-height:1.12;overflow-wrap:anywhere}
+#catalog .course-reveal{display:none}
+#catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal,#catalog .course-tile.expanded .course-reveal{display:flex;flex-direction:column;gap:12px}
+#catalog .course-reveal p{font-size:13px}
+#catalog .course-tile .details{max-height:165px;overflow-y:auto}
+#catalog .course-tile .details p{font-size:12px}
+#catalog .card button{border-top:1px solid #6a5c44}
+.card,.stat,.notice,.desk{border-color:#514a3f}
+.quarter{border-top-color:var(--accent)}
+@media(max-width:750px){.region-grid{grid-template-columns:1fr}.region-copy h2{max-width:none}.hero-inner{min-height:570px}.hero h1{font-size:clamp(56px,12vw,90px)}#catalog .course-tile{flex-basis:170px}#catalog .course-tile.expanded{flex-basis:280px}}
+@media(hover:none){#catalog .course-tile:first-child{flex-basis:280px}#catalog .course-tile:first-child .course-reveal{display:flex;flex-direction:column;gap:12px}}
 </style></head><body><header><div class="wrap nav"><a class="brand" href="#campus"><div class="shield" aria-hidden="true"><span>D</span><span>A</span></div><div><b>DADDY'S ACADEMY</b><small>Est. in mischief · The Professor's campus</small></div></a><nav class="navlinks" aria-label="Main navigation"><a href="#campus">Campus</a><a href="#catalog">Catalog</a><a href="#year">Academic Year</a><a href="#desk">Student Desk</a><a href="#handbook">Handbook</a></nav></div></header>
 <main><section id="campus" class="hero">
 <div class="hero-slides" aria-hidden="true">
 <div class="hero-slide is-active" style="background-image:url('assets/academy-library.jpg')"></div>
-<div class="hero-slide" style="background-image:url('assets/academy-lounge.jpg')"></div>
-<div class="hero-slide" style="background-image:url('assets/academy-modern-study.jpg')"></div>
+
+
 <div class="hero-slide" style="background-image:url('assets/academy-campus.jpg')"></div>
 </div>
-<div class="wrap hero-inner"><div><div class="eyebrow">An institution of delightful trouble</div><h1>Class is<br><em>in session.</em></h1><p>For the curious, the clever, and the wonderfully difficult. An intimate academy for playful lessons, shared challenges, gold stars, and memorable promotions.</p><div class="actions"><a class="btn" href="#catalog">Explore the curriculum</a><a class="btn secondary" href="#desk">Visit student desk</a></div></div><div class="hero-mark"><div class="shield large" aria-label="Daddy's Academy DA shield"><span>D</span><span>A</span></div></div></div><div class="hero-controls" aria-label="Welcome image controls"><button type="button" id="slidePrev" aria-label="Previous image">‹</button><button type="button" class="slide-dot" aria-label="Show library image" aria-pressed="true">1</button><button type="button" class="slide-dot" aria-label="Show lounge image" aria-pressed="false">2</button><button type="button" class="slide-dot" aria-label="Show modern study image" aria-pressed="false">3</button><button type="button" class="slide-dot" aria-label="Show campus image" aria-pressed="false">4</button><button type="button" id="slideNext" aria-label="Next image">›</button><button type="button" id="slidePause" aria-label="Pause slideshow">Ⅱ</button></div></section>
+<div class="wrap hero-inner"><div><div class="eyebrow">An institution of delightful trouble</div><h1>Class is<br><em>in session.</em></h1><p>For the curious, the clever, and the wonderfully difficult. An intimate academy for playful lessons, shared challenges, gold stars, and memorable promotions.</p><div class="actions"><a class="btn" href="#catalog">Explore the curriculum</a><a class="btn secondary" href="#desk">Visit student desk</a></div></div><div class="hero-mark"><div class="shield large" aria-label="Daddy's Academy DA shield"><span>D</span><span>A</span></div></div></div><div class="hero-controls" aria-label="Welcome image controls"><button type="button" id="slidePrev" aria-label="Previous image">‹</button><button type="button" class="slide-dot" aria-label="Show library image" aria-pressed="true">1</button><button type="button" class="slide-dot" aria-label="Show campus image" aria-pressed="false">2</button><button type="button" id="slideNext" aria-label="Next image">›</button><button type="button" id="slidePause" aria-label="Pause slideshow">Ⅱ</button></div></section>
 <section class="section"><div class="wrap"><div class="eyebrow">Welcome to campus</div><h2>Good students. Better troublemakers.</h2><p class="lead">The Academy is an ongoing, mutually chosen roleplay—not a race to graduation. Lessons are invitations, challenges are negotiated, and even the Professor has homework. Earned recognition matters. So does knowing when to put the books away.</p><div class="stats"><div class="stat"><strong>10</strong><small>Preview courses</small></div><div class="stat"><strong>4</strong><small>Academic quarters</small></div><div class="stat"><strong>∞</strong><small>Reasons to return</small></div></div></div></section>
+<section class="section region-section" aria-label="Pacific Northwest region">
+<div class="wrap region-grid"><div class="region-copy"><div class="eyebrow">Beyond campus</div>
+<h2>Connected across the Northwest.</h2>
+<p class="lead">The Academy has room for curious minds, wherever they happen to be.</p></div>
+<div class="region-map" role="img" aria-label="Stylized topographic Pacific Northwest map showing Washington, Idaho, Oregon, Spokane and Coeur d'Alene">
+<svg viewBox="0 0 700 470" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><pattern id="topo" width="175" height="100" patternUnits="userSpaceOnUse"><path d="M-40 75 Q 25 -20 105 34 T 215 10 M-50 100 Q 35 10 110 60 T 220 35 M-40 128 Q 30 40 100 90 T 215 60 M-40 45 Q 15 -45 95 8 T 220 -10" fill="none" stroke="#b69a5e" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
+<rect width="700" height="470" fill="url(#topo)"/>
+<path d="M130 60 L450 60 L450 238 L129 238 L121 188 L133 145 L122 107 Z" fill="#bda05c" fill-opacity=".065" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M129 239 L450 239 L448 405 L105 405 L121 346 L116 303 Z" fill="#bda05c" fill-opacity=".04" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M451 75 L497 79 L500 116 L522 130 L512 172 L543 193 L540 226 L558 263 L560 405 L449 405 L450 240 Z" fill="#bda05c" fill-opacity=".06" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M129 61 Q116 85 125 110 T120 165 T130 239" stroke="#c6b98c" stroke-width="2" fill="none"/>
+<g fill="#c8c0ac" font-family="Arial,sans-serif" letter-spacing="4" font-size="16"><text x="250" y="162">WASHINGTON</text><text x="250" y="329">OREGON</text><text x="479" y="315" transform="rotate(-90 479 315)">IDAHO</text></g>
+<g stroke="#d2ad62" fill="#d2ad62"><circle cx="425" cy="192" r="5"/><circle cx="461" cy="196" r="5"/><path d="M425 192 L461 196" stroke-dasharray="3 5" stroke-width="1.3"/></g>
+<g fill="#f6ebd5" font-size="14" font-family="Arial,sans-serif"><text x="353" y="182">Spokane</text><text x="469" y="185">Coeur d'Alene</text></g>
+<g fill="#d2ad62" font-size="10" letter-spacing="3" font-family="Arial,sans-serif"><text x="38" y="32">PACIFIC NORTHWEST</text><text x="38" y="452">WASHINGTON / IDAHO / OREGON</text></g>
+</svg></div></div></section>
 <section id="catalog" class="section"><div class="wrap"><div class="row"><div><div class="eyebrow">Office of the registrar</div><h2>Course catalog</h2><p class="lead">Tap a course to preview its challenge, extra credit, and lesson objective. Catalog entries are proposals unless individually agreed.</p></div><span class="tag idea">Preview edition · 2026</span></div><div class="filters" id="filters"></div><div class="courses" id="courses"></div></div></section>
 <section id="year" class="section"><div class="wrap"><div class="eyebrow">A lifetime of electives</div><h2>The academic year</h2><p class="lead">Four seasonal themes, with no mandatory timeline. Students can revisit favorite courses, choose new electives, and celebrate each completed chapter.</p><div class="quarters"><div class="quarter"><small>Fall term</small><h3>Foundations & Rituals</h3><p>Agreements, greetings, tiny traditions, and first gold stars.</p></div><div class="quarter"><small>Winter term</small><h3>Communication & Etiquette</h3><p>Listening, noticing, asking, and playful accountability.</p></div><div class="quarter"><small>Spring term</small><h3>Physical Education</h3><p>Movement, feedback, and mutually chosen experiences.</p></div><div class="quarter"><small>Summer term</small><h3>Electives & Honors</h3><p>Creative challenges, reflection, recognition, and celebrations.</p></div></div></div></section>
 <section id="desk" class="section"><div class="wrap"><div class="eyebrow">Student affairs</div><h2>The student desk</h2><p class="lead">Explore the Academy’s traditions, lessons, and possibilities. Individual assignments and progress remain private.</p><div class="desk"><div class="deskgrid"><div><h3>Welcome, student.</h3><p>Begin with the foundations, explore the catalog, and choose the lessons that make sense together.</p><div class="notice"><strong>Enrollment:</strong> Each student’s course of study is personal, collaborative, and agreed upon together.</div></div><div><h3>A note from the Professor</h3><p>Recognition isn't just a score. Gold stars, praise, keepsakes, and promotions are meaningful because they celebrate effort and connection.</p></div></div></div></div></section>
@@ -53,7 +101,26 @@ const data=[
 {code:'PE 102',title:'Sensation & Feedback',dept:'Physical Education',desc:'A lesson in noticing and communicating.',challenge:'Agree on a low-stakes sensory activity and share what you liked or disliked.',extra:'Design a simple comfort check-in.',goal:'Communicating preferences and stopping when desired.'},
 {code:'401',title:'Scene Planning Studio',dept:'Advanced',desc:'Good adventures begin with a good plan.',challenge:'Co-create a fictional scene outline, including limits, pause cues, and aftercare preferences.',extra:'Plan a debrief over a favorite snack.',goal:'Shared expectations, preparation, and thoughtful reflection.'}
 ];
-let filter='All';const categories=['All','Foundations','Communication','Mischief','Physical Education','Advanced'];const f=document.getElementById('filters'),c=document.getElementById('courses');function render(){f.innerHTML=categories.map(x=>`<button class="chip ${filter===x?'selected':''}" data-filter="${x}">${x}</button>`).join('');c.innerHTML=data.filter(x=>filter==='All'||x.dept===filter).map(x=>`<article class="card"><span class="code">${x.code} / ${x.dept.toUpperCase()}</span><h3>${x.title}</h3><p>${x.desc}</p><span class="tag ${x.status?'':'idea'}">${x.status||'Elective'}</span><button type="button" aria-expanded="false">View course details +</button><div class="details"><p><b>Challenge:</b> ${x.challenge}</p><p><b>Extra credit:</b> ${x.extra}</p><p><b>Lesson objective:</b> ${x.goal}</p></div></article>`).join('');f.querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;render()});c.querySelectorAll('.card button').forEach(b=>b.onclick=()=>{const d=b.nextElementSibling;const open=d.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'Close course details −':'View course details +'})}render();
+let filter='All';const categories=['All','Foundations','Communication','Mischief','Physical Education','Advanced'];
+const f=document.getElementById('filters'),c=document.getElementById('courses');
+const courseIcons={'101':'✦','102':'♧','103':'◉','ETQ 101':'♜','201':'⚑','202':'✧','COM 101':'◎','PE 101':'↗','PE 102':'◇','401':'▱'};
+function render(){
+ f.innerHTML=categories.map(x=>`<button class="chip ${filter===x?'selected':''}" data-filter="${x}">${x}</button>`).join('');
+ c.innerHTML=data.filter(x=>filter==='All'||x.dept===filter).map((x,i)=>`<article class="card course-tile" tabindex="0">
+ <div class="course-icon" aria-hidden="true">${courseIcons[x.code]||'✦'}</div>
+ <span class="code">${x.code} / ${x.dept.toUpperCase()}</span>
+ <h3>${x.title}</h3>
+ <div class="course-reveal"><p>${x.desc}</p><span class="tag ${x.status?'':'idea'}">${x.status||'Elective'}</span>
+ <button type="button" aria-expanded="false">View course details +</button>
+ <div class="details"><p><b>Challenge:</b> ${x.challenge}</p><p><b>Extra credit:</b> ${x.extra}</p><p><b>Lesson objective:</b> ${x.goal}</p></div></div></article>`).join('');
+ f.querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;render()});
+ c.querySelectorAll('.course-tile').forEach(tile=>{
+  tile.addEventListener('click',e=>{if(e.target.closest('button'))return;tile.classList.toggle('expanded')});
+  tile.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!e.target.closest('button')){e.preventDefault();tile.classList.toggle('expanded')}});
+  const b=tile.querySelector('button');
+  b.onclick=()=>{tile.classList.add('expanded');const d=b.nextElementSibling;const open=d.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'Close course details −':'View course details +'};
+ });
+}render();
 </script><script>
 (function(){
 const slides=[...document.querySelectorAll('.hero-slide')], dots=[...document.querySelectorAll('.slide-dot')];
