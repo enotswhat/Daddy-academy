@@ -56,7 +56,38 @@ header{background:#17191df0;border-bottom-color:#45413a}
 .quarter{border-top-color:var(--accent)}
 @media(max-width:750px){.region-grid{grid-template-columns:1fr}.region-copy h2{max-width:none}.hero-inner{min-height:570px}.hero h1{font-size:clamp(56px,12vw,90px)}#catalog .course-tile{flex-basis:170px}#catalog .course-tile.expanded{flex-basis:280px}}
 @media(hover:none){#catalog .course-tile:first-child{flex-basis:280px}#catalog .course-tile:first-child .course-reveal{display:flex;flex-direction:column;gap:12px}}
-</style></head><body><header><div class="wrap nav"><a class="brand" href="#campus"><div class="shield" aria-hidden="true"><span>D</span><span>A</span></div><div><b>DADDY'S ACADEMY</b><small>Est. in mischief · The Professor's campus</small></div></a><nav class="navlinks" aria-label="Main navigation"><a href="#campus">Campus</a><a href="#catalog">Catalog</a><a href="#year">Academic Year</a><a href="#desk">Student Desk</a><a href="#handbook">Handbook</a></nav></div></header>
+
+/* Northwest map spans the entire page beneath content. */
+body{position:relative;background:#17191d}
+.site-topography{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#17191d}
+.site-topography svg{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:max(100vw,1150px);height:auto;opacity:.68}
+header{background:#17191df2}
+.section{background:rgba(19,21,25,.82)!important;backdrop-filter:blur(1px)}
+.region-section{background:rgba(19,21,25,.25)!important;min-height:230px}
+.region-grid{grid-template-columns:1fr}
+.region-copy{max-width:650px}
+#catalog{background:rgba(20,21,25,.90)!important}
+.course-gallery-shell{display:flex;align-items:center;gap:10px}
+#catalog .courses{flex:1;min-width:0;display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:thin}
+#catalog .course-tile{flex:0 0 182px;min-height:355px;scroll-snap-align:start}
+#catalog .course-tile:hover,#catalog .course-tile:focus-within,#catalog .course-tile.expanded{flex-basis:310px}
+.gallery-arrow{flex:0 0 38px;height:48px;background:#25282ccc;border:1px solid #9c865a;color:#e4d5b8;font-size:30px;cursor:pointer}
+.gallery-arrow:hover{background:#443a2c}
+#catalog .course-tile .course-reveal{display:none}
+#catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal,#catalog .course-tile.expanded .course-reveal{display:flex}
+@media(max-width:700px){.gallery-arrow{flex-basis:30px}.course-gallery-shell{gap:4px}#catalog .course-tile{flex-basis:160px}#catalog .course-tile.expanded{flex-basis:275px}.site-topography svg{width:1150px;left:62%}}
+</style></head><body><div class="site-topography" aria-hidden="true"><svg viewBox="0 0 700 470" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><pattern id="topo" width="175" height="100" patternUnits="userSpaceOnUse"><path d="M-40 75 Q 25 -20 105 34 T 215 10 M-50 100 Q 35 10 110 60 T 220 35 M-40 128 Q 30 40 100 90 T 215 60 M-40 45 Q 15 -45 95 8 T 220 -10" fill="none" stroke="#b69a5e" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
+<rect width="700" height="470" fill="url(#topo)"/>
+<path d="M130 60 L450 60 L450 238 L129 238 L121 188 L133 145 L122 107 Z" fill="#bda05c" fill-opacity=".065" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M129 239 L450 239 L448 405 L105 405 L121 346 L116 303 Z" fill="#bda05c" fill-opacity=".04" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M451 75 L497 79 L500 116 L522 130 L512 172 L543 193 L540 226 L558 263 L560 405 L449 405 L450 240 Z" fill="#bda05c" fill-opacity=".06" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M129 61 Q116 85 125 110 T120 165 T130 239" stroke="#c6b98c" stroke-width="2" fill="none"/>
+<g fill="#c8c0ac" font-family="Arial,sans-serif" letter-spacing="4" font-size="16"><text x="250" y="162">WASHINGTON</text><text x="250" y="329">OREGON</text><text x="479" y="315" transform="rotate(-90 479 315)">IDAHO</text></g>
+<g stroke="#d2ad62" fill="#d2ad62"><circle cx="425" cy="192" r="5"/><circle cx="461" cy="196" r="5"/><path d="M425 192 L461 196" stroke-dasharray="3 5" stroke-width="1.3"/></g>
+<g fill="#f6ebd5" font-size="14" font-family="Arial,sans-serif"><text x="353" y="182">Spokane</text><text x="469" y="185">Coeur d'Alene</text></g>
+<g fill="#d2ad62" font-size="10" letter-spacing="3" font-family="Arial,sans-serif"><text x="38" y="32">PACIFIC NORTHWEST</text><text x="38" y="452">WASHINGTON / IDAHO / OREGON</text></g>
+</svg></div><header><div class="wrap nav"><a class="brand" href="#campus"><div class="shield" aria-hidden="true"><span>D</span><span>A</span></div><div><b>DADDY'S ACADEMY</b><small>Est. in mischief · The Professor's campus</small></div></a><nav class="navlinks" aria-label="Main navigation"><a href="#campus">Campus</a><a href="#catalog">Catalog</a><a href="#year">Academic Year</a><a href="#desk">Student Desk</a><a href="#handbook">Handbook</a></nav></div></header>
 <main><section id="campus" class="hero">
 <div class="hero-slides" aria-hidden="true">
 <div class="hero-slide is-active" style="background-image:url('assets/academy-library.jpg')"></div>
@@ -70,20 +101,8 @@ header{background:#17191df0;border-bottom-color:#45413a}
 <div class="wrap region-grid"><div class="region-copy"><div class="eyebrow">Beyond campus</div>
 <h2>Connected across the Northwest.</h2>
 <p class="lead">The Academy has room for curious minds, wherever they happen to be.</p></div>
-<div class="region-map" role="img" aria-label="Stylized topographic Pacific Northwest map showing Washington, Idaho, Oregon, Spokane and Coeur d'Alene">
-<svg viewBox="0 0 700 470" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<defs><pattern id="topo" width="175" height="100" patternUnits="userSpaceOnUse"><path d="M-40 75 Q 25 -20 105 34 T 215 10 M-50 100 Q 35 10 110 60 T 220 35 M-40 128 Q 30 40 100 90 T 215 60 M-40 45 Q 15 -45 95 8 T 220 -10" fill="none" stroke="#b69a5e" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
-<rect width="700" height="470" fill="url(#topo)"/>
-<path d="M130 60 L450 60 L450 238 L129 238 L121 188 L133 145 L122 107 Z" fill="#bda05c" fill-opacity=".065" stroke="#aa955f" stroke-width="1.4"/>
-<path d="M129 239 L450 239 L448 405 L105 405 L121 346 L116 303 Z" fill="#bda05c" fill-opacity=".04" stroke="#aa955f" stroke-width="1.4"/>
-<path d="M451 75 L497 79 L500 116 L522 130 L512 172 L543 193 L540 226 L558 263 L560 405 L449 405 L450 240 Z" fill="#bda05c" fill-opacity=".06" stroke="#aa955f" stroke-width="1.4"/>
-<path d="M129 61 Q116 85 125 110 T120 165 T130 239" stroke="#c6b98c" stroke-width="2" fill="none"/>
-<g fill="#c8c0ac" font-family="Arial,sans-serif" letter-spacing="4" font-size="16"><text x="250" y="162">WASHINGTON</text><text x="250" y="329">OREGON</text><text x="479" y="315" transform="rotate(-90 479 315)">IDAHO</text></g>
-<g stroke="#d2ad62" fill="#d2ad62"><circle cx="425" cy="192" r="5"/><circle cx="461" cy="196" r="5"/><path d="M425 192 L461 196" stroke-dasharray="3 5" stroke-width="1.3"/></g>
-<g fill="#f6ebd5" font-size="14" font-family="Arial,sans-serif"><text x="353" y="182">Spokane</text><text x="469" y="185">Coeur d'Alene</text></g>
-<g fill="#d2ad62" font-size="10" letter-spacing="3" font-family="Arial,sans-serif"><text x="38" y="32">PACIFIC NORTHWEST</text><text x="38" y="452">WASHINGTON / IDAHO / OREGON</text></g>
-</svg></div></div></section>
-<section id="catalog" class="section"><div class="wrap"><div class="row"><div><div class="eyebrow">Office of the registrar</div><h2>Course catalog</h2><p class="lead">Tap a course to preview its challenge, extra credit, and lesson objective. Catalog entries are proposals unless individually agreed.</p></div><span class="tag idea">Preview edition · 2026</span></div><div class="filters" id="filters"></div><div class="courses" id="courses"></div></div></section>
+</div></section>
+<section id="catalog" class="section"><div class="wrap"><div class="row"><div><div class="eyebrow">Office of the registrar</div><h2>Course catalog</h2><p class="lead">Tap a course to preview its challenge, extra credit, and lesson objective. Catalog entries are proposals unless individually agreed.</p></div><span class="tag idea">Preview edition · 2026</span></div><div class="filters" id="filters"></div><div class="course-gallery-shell"><button class="gallery-arrow" id="galleryPrev" type="button" aria-label="Scroll courses left">‹</button><div class="courses" id="courses" aria-label="Horizontal course gallery"></div><button class="gallery-arrow" id="galleryNext" type="button" aria-label="Scroll courses right">›</button></div></div></section>
 <section id="year" class="section"><div class="wrap"><div class="eyebrow">A lifetime of electives</div><h2>The academic year</h2><p class="lead">Four seasonal themes, with no mandatory timeline. Students can revisit favorite courses, choose new electives, and celebrate each completed chapter.</p><div class="quarters"><div class="quarter"><small>Fall term</small><h3>Foundations & Rituals</h3><p>Agreements, greetings, tiny traditions, and first gold stars.</p></div><div class="quarter"><small>Winter term</small><h3>Communication & Etiquette</h3><p>Listening, noticing, asking, and playful accountability.</p></div><div class="quarter"><small>Spring term</small><h3>Physical Education</h3><p>Movement, feedback, and mutually chosen experiences.</p></div><div class="quarter"><small>Summer term</small><h3>Electives & Honors</h3><p>Creative challenges, reflection, recognition, and celebrations.</p></div></div></div></section>
 <section id="desk" class="section"><div class="wrap"><div class="eyebrow">Student affairs</div><h2>The student desk</h2><p class="lead">Explore the Academy’s traditions, lessons, and possibilities. Individual assignments and progress remain private.</p><div class="desk"><div class="deskgrid"><div><h3>Welcome, student.</h3><p>Begin with the foundations, explore the catalog, and choose the lessons that make sense together.</p><div class="notice"><strong>Enrollment:</strong> Each student’s course of study is personal, collaborative, and agreed upon together.</div></div><div><h3>A note from the Professor</h3><p>Recognition isn't just a score. Gold stars, praise, keepsakes, and promotions are meaningful because they celebrate effort and connection.</p></div></div></div></div></section>
 <section id="handbook" class="section"><div class="wrap"><div class="eyebrow">The Academy code</div><h2>The student handbook</h2><p class="manifesto">“Every good student starts somewhere. Even the feral ones.”</p><div class="deskgrid" style="margin-top:30px"><div class="notice"><strong>Consent is the prerequisite.</strong><p>Every challenge, title, ritual, or reward is mutually chosen. Students can pause, decline, or renegotiate without losing standing.</p></div><div class="notice"><strong>The Professor has standards, too.</strong><p>Clear instructions, thoughtful recognition, reliable follow-through, and accountability are part of the role. Real relationship concerns stay outside playful grading.</p></div></div></div></section>
@@ -103,7 +122,7 @@ const data=[
 ];
 let filter='All';const categories=['All','Foundations','Communication','Mischief','Physical Education','Advanced'];
 const f=document.getElementById('filters'),c=document.getElementById('courses');
-const courseIcons={'101':'✦','102':'♧','103':'◉','ETQ 101':'♜','201':'⚑','202':'✧','COM 101':'◎','PE 101':'↗','PE 102':'◇','401':'▱'};
+const courseIcons={'101':'➜','102':'♧','103':'◉','ETQ 101':'♜','201':'⚑','202':'✧','COM 101':'◎','PE 101':'↗','PE 102':'◇','401':'▱'};
 function render(){
  f.innerHTML=categories.map(x=>`<button class="chip ${filter===x?'selected':''}" data-filter="${x}">${x}</button>`).join('');
  c.innerHTML=data.filter(x=>filter==='All'||x.dept===filter).map((x,i)=>`<article class="card course-tile" tabindex="0">
@@ -121,6 +140,8 @@ function render(){
   b.onclick=()=>{tile.classList.add('expanded');const d=b.nextElementSibling;const open=d.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'Close course details −':'View course details +'};
  });
 }render();
+document.getElementById('galleryPrev').addEventListener('click',()=>c.scrollBy({left:-330,behavior:'smooth'}));
+document.getElementById('galleryNext').addEventListener('click',()=>c.scrollBy({left:330,behavior:'smooth'}));
 </script><script>
 (function(){
 const slides=[...document.querySelectorAll('.hero-slide')], dots=[...document.querySelectorAll('.slide-dot')];
