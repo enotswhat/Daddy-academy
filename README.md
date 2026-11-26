@@ -1,1 +1,8 @@
-Daddy’s Academy — Northwest map and horizontal course gallery. Upload index.html and assets folder to GitHub Pages. Original course names, descriptions, challenges, objectives, and school crest are preserved. The map is a decorative stylized Washington–Idaho–Oregon regional illustration with Spokane and Coeur d’Alene markers, not a geographically precise map. The map runs behind the entire page. Course previews expand on hover/focus or tap, with arrow controls for horizontal scrolling. Header rotates the original college photographs. Public theme controls are absent.
+# Daddy's Academy — Northwest Theme
+Upload index.html and the complete assets folder to your GitHub Pages repository root.
+School colors: edit `--accent` in index.html under `OWNER SCHOOL COLORS`.
+Burnt orange #bd5a22 (default); antique gold #b89552; oxblood #84333b; deep purple #70408c.
+No public color picker. The accent changes the crest, borders, cards and buttons.
+Map: public-domain `Pacific_northwest-relief.png` by Qyd, from Wikimedia Commons, with a locally embedded decorative fallback. Source: https://commons.wikimedia.org/wiki/File:Pacific_northwest-relief.png
+The four user-supplied header photos remain in the carousel.
+Existing course copy and lesson details are unchanged.

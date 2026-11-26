@@ -76,6 +76,26 @@ header{background:#17191df2}
 #catalog .course-tile .course-reveal{display:none}
 #catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal,#catalog .course-tile.expanded .course-reveal{display:flex}
 @media(max-width:700px){.gallery-arrow{flex-basis:30px}.course-gallery-shell{gap:4px}#catalog .course-tile{flex-basis:160px}#catalog .course-tile.expanded{flex-basis:275px}.site-topography svg{width:1150px;left:62%}}
+
+/* OWNER SCHOOL COLORS. Edit --accent to change entire website.
+ burnt orange #bd5a22; antique gold #b89552; oxblood #84333b; deep purple #70408c */
+:root{--accent:#bd5a22;--accentdark:#bd5a22;--accent-line:color-mix(in srgb,var(--accent) 68%,#272727)}
+.academy-crest{display:block;overflow:visible;flex-shrink:0}
+.crest-small{width:52px;height:59px}.crest-large{width:192px;height:217px;filter:drop-shadow(0 15px 15px #0009)}
+.site-topography{background-color:#17191d;background-image:linear-gradient(#111318b9,#111318e0),url("https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_northwest-relief.png");background-position:center;background-repeat:no-repeat;background-size:cover}
+.site-topography svg{opacity:.17}
+.section{background:rgba(18,20,24,.72)!important;border-bottom:3px solid var(--accent-line)!important}
+#catalog{background:rgba(18,20,24,.86)!important}
+.region-section{background:rgba(18,20,24,.38)!important;border-top:6px solid var(--accent)!important}
+header{border-bottom:3px solid var(--accent-line)}
+.card,.stat,.notice,.desk,.quarter{border:1px solid var(--accent-line)!important;box-shadow:inset 4px 0 0 color-mix(in srgb,var(--accent) 24%,transparent)}
+#catalog .course-tile{border-color:var(--accent-line)!important}
+#catalog .course-tile:hover,#catalog .course-tile:focus-within,#catalog .course-tile.expanded{border-color:var(--accent)!important;box-shadow:inset 6px 0 0 var(--accent)}
+.gallery-arrow,.tag,.chip{border-color:var(--accent-line)}
+.chip.selected,.btn{background:var(--accent);border-color:var(--accent)}
+.hero-controls button[aria-pressed=true]{background:var(--accent)}
+.quarter{border-top:5px solid var(--accent)!important}
+@media(max-width:850px){.hero-mark .crest-large{transform:scale(.75)}}
 </style></head><body><div class="site-topography" aria-hidden="true"><svg viewBox="0 0 700 470" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs><pattern id="topo" width="175" height="100" patternUnits="userSpaceOnUse"><path d="M-40 75 Q 25 -20 105 34 T 215 10 M-50 100 Q 35 10 110 60 T 220 35 M-40 128 Q 30 40 100 90 T 215 60 M-40 45 Q 15 -45 95 8 T 220 -10" fill="none" stroke="#b69a5e" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
 <rect width="700" height="470" fill="url(#topo)"/>
@@ -87,15 +107,15 @@ header{background:#17191df2}
 <g stroke="#d2ad62" fill="#d2ad62"><circle cx="425" cy="192" r="5"/><circle cx="461" cy="196" r="5"/><path d="M425 192 L461 196" stroke-dasharray="3 5" stroke-width="1.3"/></g>
 <g fill="#f6ebd5" font-size="14" font-family="Arial,sans-serif"><text x="353" y="182">Spokane</text><text x="469" y="185">Coeur d'Alene</text></g>
 <g fill="#d2ad62" font-size="10" letter-spacing="3" font-family="Arial,sans-serif"><text x="38" y="32">PACIFIC NORTHWEST</text><text x="38" y="452">WASHINGTON / IDAHO / OREGON</text></g>
-</svg></div><header><div class="wrap nav"><a class="brand" href="#campus"><div class="shield" aria-hidden="true"><span>D</span><span>A</span></div><div><b>DADDY'S ACADEMY</b><small>Est. in mischief · The Professor's campus</small></div></a><nav class="navlinks" aria-label="Main navigation"><a href="#campus">Campus</a><a href="#catalog">Catalog</a><a href="#year">Academic Year</a><a href="#desk">Student Desk</a><a href="#handbook">Handbook</a></nav></div></header>
+</svg></div><header><div class="wrap nav"><a class="brand" href="#campus"><svg class="academy-crest crest-small" viewBox="0 0 200 220" role="img" aria-label="DA shield crest"><defs><clipPath id="crestClip"><path d="M100 2 L198 20 L198 145 Q195 190 100 218 Q5 190 2 145 L2 20 Z"/></clipPath></defs><g clip-path="url(#crestClip)"><rect width="200" height="220" fill="#0b0b0b"/><path d="M200 20 L200 220 L0 220 Z" fill="var(--accent)"/><text x="9" y="104" font-family="Arial,Helvetica,sans-serif" font-size="108" font-weight="900" fill="var(--accent)">D</text><text x="106" y="187" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="#0b0b0b">A</text></g></svg><div><b>DADDY'S ACADEMY</b><small>Est. in mischief · The Professor's campus</small></div></a><nav class="navlinks" aria-label="Main navigation"><a href="#campus">Campus</a><a href="#catalog">Catalog</a><a href="#year">Academic Year</a><a href="#desk">Student Desk</a><a href="#handbook">Handbook</a></nav></div></header>
 <main><section id="campus" class="hero">
 <div class="hero-slides" aria-hidden="true">
-<div class="hero-slide is-active" style="background-image:url('assets/academy-library.jpg')"></div>
-
-
-<div class="hero-slide" style="background-image:url('assets/academy-campus.jpg')"></div>
+<div class="hero-slide is-active" style="background-image:url(&quot;assets/academy-library.jpg&quot;)"></div>
+<div class="hero-slide" style="background-image:url(&quot;assets/academy-lounge.jpg&quot;)"></div>
+<div class="hero-slide" style="background-image:url(&quot;assets/academy-modern-study.jpg&quot;)"></div>
+<div class="hero-slide" style="background-image:url(&quot;assets/academy-campus.jpg&quot;)"></div>
 </div>
-<div class="wrap hero-inner"><div><div class="eyebrow">An institution of delightful trouble</div><h1>Class is<br><em>in session.</em></h1><p>For the curious, the clever, and the wonderfully difficult. An intimate academy for playful lessons, shared challenges, gold stars, and memorable promotions.</p><div class="actions"><a class="btn" href="#catalog">Explore the curriculum</a><a class="btn secondary" href="#desk">Visit student desk</a></div></div><div class="hero-mark"><div class="shield large" aria-label="Daddy's Academy DA shield"><span>D</span><span>A</span></div></div></div><div class="hero-controls" aria-label="Welcome image controls"><button type="button" id="slidePrev" aria-label="Previous image">‹</button><button type="button" class="slide-dot" aria-label="Show library image" aria-pressed="true">1</button><button type="button" class="slide-dot" aria-label="Show campus image" aria-pressed="false">2</button><button type="button" id="slideNext" aria-label="Next image">›</button><button type="button" id="slidePause" aria-label="Pause slideshow">Ⅱ</button></div></section>
+<div class="wrap hero-inner"><div><div class="eyebrow">An institution of delightful trouble</div><h1>Class is<br><em>in session.</em></h1><p>For the curious, the clever, and the wonderfully difficult. An intimate academy for playful lessons, shared challenges, gold stars, and memorable promotions.</p><div class="actions"><a class="btn" href="#catalog">Explore the curriculum</a><a class="btn secondary" href="#desk">Visit student desk</a></div></div><div class="hero-mark"><svg class="academy-crest crest-large" viewBox="0 0 200 220" role="img" aria-label="DA shield crest"><defs><clipPath id="crestClip"><path d="M100 2 L198 20 L198 145 Q195 190 100 218 Q5 190 2 145 L2 20 Z"/></clipPath></defs><g clip-path="url(#crestClip)"><rect width="200" height="220" fill="#0b0b0b"/><path d="M200 20 L200 220 L0 220 Z" fill="var(--accent)"/><text x="9" y="104" font-family="Arial,Helvetica,sans-serif" font-size="108" font-weight="900" fill="var(--accent)">D</text><text x="106" y="187" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="#0b0b0b">A</text></g></svg></div></div><div class="hero-controls" aria-label="Welcome image controls"><button type="button" id="slidePrev" aria-label="Previous image">‹</button><button type="button" class="slide-dot" aria-label="Show library" aria-pressed="True">1</button><button type="button" class="slide-dot" aria-label="Show lounge" aria-pressed="False">2</button><button type="button" class="slide-dot" aria-label="Show modern study" aria-pressed="False">3</button><button type="button" class="slide-dot" aria-label="Show campus" aria-pressed="False">4</button><button type="button" id="slideNext" aria-label="Next image">›</button><button type="button" id="slidePause" aria-label="Pause slideshow">Ⅱ</button></div></section>
 <section class="section"><div class="wrap"><div class="eyebrow">Welcome to campus</div><h2>Good students. Better troublemakers.</h2><p class="lead">The Academy is an ongoing, mutually chosen roleplay—not a race to graduation. Lessons are invitations, challenges are negotiated, and even the Professor has homework. Earned recognition matters. So does knowing when to put the books away.</p><div class="stats"><div class="stat"><strong>10</strong><small>Preview courses</small></div><div class="stat"><strong>4</strong><small>Academic quarters</small></div><div class="stat"><strong>∞</strong><small>Reasons to return</small></div></div></div></section>
 <section class="section region-section" aria-label="Pacific Northwest region">
 <div class="wrap region-grid"><div class="region-copy"><div class="eyebrow">Beyond campus</div>
