@@ -1,0 +1,267 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11110f"><title>Daddy's Academy — Campus</title><style>
+:root{--bg:#11110f;--panel:#1d1c19;--panel2:#24221e;--text:#f4eee3;--muted:#b8afa0;--line:#484039;--accent:#c58b48;--accentdark:#a56726;--contrast:#161411;--cream:#f0e4d0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}header{position:sticky;top:0;z-index:10;background:#11110ff2;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.wrap{max-width:1160px;margin:auto;padding:0 26px}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}.brand{display:flex;gap:13px;align-items:center;text-decoration:none}.brand b{font-size:17px;letter-spacing:.06em}.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:.19em;text-transform:uppercase}.shield{width:52px;height:59px;flex:none;clip-path:polygon(50% 0,100% 9%,100% 65%,82% 87%,50% 100%,18% 87%,0 65%,0 9%);background:linear-gradient(135deg,#121212 0 49.7%,var(--accent) 50%);position:relative;filter:drop-shadow(0 2px 1px #000)}.shield span{position:absolute;font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:900;line-height:1;color:var(--accent);font-size:23px;top:11px;left:9px}.shield span:last-child{color:#101010;top:30px;left:29px}.shield.large{width:192px;height:217px;filter:drop-shadow(0 18px 18px #0008)}.shield.large span{font-size:85px;top:40px;left:27px}.shield.large span:last-child{top:117px;left:110px}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.09em;text-transform:uppercase}.navlinks a:hover,.navlinks a.active{color:var(--text)}.btn{display:inline-block;background:var(--accent);color:var(--contrast);border:1px solid var(--accent);border-radius:3px;padding:11px 19px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}.btn:hover{filter:brightness(1.12)}.hero{background:radial-gradient(ellipse at 80% 20%,#3b2a1a 0%,transparent 42%),linear-gradient(125deg,#181714,#11110f);border-bottom:1px solid var(--line)}.hero-inner{display:grid;grid-template-columns:1.4fr .7fr;align-items:center;gap:40px;min-height:480px;padding-top:70px;padding-bottom:70px}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:750}.hero h1{font-family:Georgia,serif;font-size:clamp(52px,7vw,94px);line-height:1.02;letter-spacing:-.055em;margin:16px 0 24px;font-weight:500}.hero p{color:var(--muted);font-size:18px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-mark{display:flex;justify-content:center}.section{padding:74px 0;border-bottom:1px solid #282621}.section h2{font:normal clamp(30px,4vw,49px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:10px 0 16px}.lead{color:var(--muted);max-width:760px}.row{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}.stat,.card,.notice,.desk{background:var(--panel);border:1px solid var(--line);border-radius:5px}.stat{padding:22px}.stat strong{font:normal 32px Georgia,serif;color:var(--accent);display:block}.stat small{color:var(--muted);letter-spacing:.08em;text-transform:uppercase}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0}.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:7px 14px;border-radius:40px;font-size:12px}.chip.selected{background:var(--accent);color:var(--contrast);border-color:var(--accent)}.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:23px;display:flex;flex-direction:column;gap:12px}.card .code{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.16em}.card h3{font:normal 26px/1.12 Georgia,serif;margin:0}.card p{color:var(--muted);margin:0;flex:1}.tag{font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #6d5c45;color:#e8c99c;border-radius:30px;padding:4px 9px;align-self:start}.tag.idea{color:var(--muted);border-color:var(--line)}.card button{background:none;border:0;color:var(--accent);padding:10px 0;text-align:left;font-size:12px;font-weight:750;letter-spacing:.07em;text-transform:uppercase}.details{border-top:1px solid var(--line);padding-top:15px;display:none}.details.open{display:block}.details p{margin:0 0 12px}.details b{color:var(--text)}.quarters{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.quarter{padding:22px;border-top:2px solid var(--accent);background:var(--panel)}.quarter small{color:var(--accent);letter-spacing:.15em;text-transform:uppercase}.quarter h3{font:normal 24px Georgia,serif;margin:12px 0}.quarter p{color:var(--muted);margin:0}.desk{padding:27px;margin-top:28px}.deskgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.desk h3{font:normal 27px Georgia,serif;margin:0 0 12px}.desk p{color:var(--muted)}.field{display:flex;flex-direction:column;gap:8px;margin:16px 0}.field label{color:var(--muted);font-size:12px}.field select,.field input{background:#12110f;border:1px solid var(--line);color:var(--text);border-radius:3px;padding:12px}.notice{padding:20px;color:var(--muted)}.notice strong{color:var(--text)}.palette{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}.palette button{display:flex;align-items:center;gap:10px;border:1px solid var(--line);color:var(--text);background:var(--panel);padding:12px 15px;border-radius:4px}.palette button.selected{border-color:var(--accent)}.swatch{width:17px;height:17px;border-radius:50%;background:var(--swatch);border:1px solid #ffffff35}.manifesto{max-width:780px;font:normal 24px/1.5 Georgia,serif}.small{font-size:12px;color:var(--muted)}footer{padding:34px 0;color:var(--muted);font-size:12px}.hidden{display:none!important}@media(max-width:850px){.courses{grid-template-columns:repeat(2,1fr)}.quarters{grid-template-columns:repeat(2,1fr)}.hero-inner{grid-template-columns:1fr .5fr}.hero-mark .shield.large{transform:scale(.75)}}@media(max-width:620px){.wrap{padding:0 18px}.nav{align-items:flex-start;padding:13px 0;flex-direction:column;gap:8px}.navlinks{gap:15px}.navlinks a{font-size:10px}.hero-inner{display:block;min-height:0;padding:65px 0}.hero-mark{display:none}.hero h1{font-size:58px}.courses,.quarters,.deskgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.section{padding:52px 0}}
+
+/* The DA crest uses bold sans-serif block lettering only. */
+/* Owner-only school colors: edit values in GitHub source.
+Burnt orange #bd5a22 | Antique gold #b89552 | Deep purple #70408c */
+:root{--accent:#b89552;--accentdark:#b89552}
+.card,.stat,.notice,.desk{border-color:color-mix(in srgb,var(--accent) 25%,#36312c)}
+/* Academy rotating photographic welcome */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#171411}
+.hero-slides{position:absolute;inset:0;z-index:-2}
+.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s ease}
+.hero-slide.is-active{opacity:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,8,8,.90) 0%,rgba(8,8,8,.70) 45%,rgba(8,8,8,.23) 100%)}
+.hero-inner{min-height:620px;position:relative}
+.hero h1{color:#fff;text-shadow:0 2px 24px #0008}
+.hero p{color:#eee8df}
+.hero-controls{position:absolute;bottom:20px;right:max(26px,calc((100vw - 1160px)/2 + 26px));display:flex;align-items:center;gap:10px;z-index:2}
+.hero-controls button{border:1px solid #ffffff88;background:#111a;color:white;border-radius:3px;padding:6px 12px;min-width:34px}
+.hero-controls button[aria-pressed=true]{background:var(--accent);color:#111;border-color:var(--accent)}
+.hero-mark .shield{box-shadow:none}
+.shield span{font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:900;font-size:30px;top:3px;left:1px}
+.shield span:last-child{font-size:23px;top:30px;left:29px}
+.shield.large span{font-size:115px;top:15px;left:0}
+.shield.large span:last-child{font-size:85px;top:117px;left:110px}
+@media(max-width:620px){.hero-inner{min-height:570px;padding-bottom:110px}.hero::before{background:linear-gradient(90deg,#080808e8,#08080888)}.hero-controls{right:18px;bottom:15px}}
+@media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Editorial campus redesign — original course copy and shield retained */
+:root{--bg:#17191d;--panel:#22252b;--panel2:#292d34;--line:#44464b;--accent:#b89552;--accentdark:#b89552;--cream:#f1e8da}
+body{background:#17191d}
+header{background:#17191df0;border-bottom-color:#45413a}
+.nav{min-height:78px}
+.hero-inner{grid-template-columns:1fr .65fr;min-height:700px}
+.hero h1{font-size:clamp(70px,9vw,130px);letter-spacing:-.06em}
+.hero::before{background:linear-gradient(90deg,#101216eb 0%,#101216b8 51%,#1012166b 100%)}
+.section{border-bottom-color:#383a40}
+.region-section{background:#17191d;padding:80px 0 60px;overflow:hidden}
+.region-grid{display:grid;grid-template-columns:.8fr 1.4fr;align-items:center;gap:24px}
+.region-map svg{display:block;width:100%;height:auto}
+.region-copy h2{max-width:370px}
+#catalog{background:#1b1d22}
+#catalog .row{margin-bottom:28px}
+#catalog .courses{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 2px 34px;align-items:stretch;scrollbar-color:var(--accent) #25282c}
+#catalog .course-tile{flex:0 0 185px;min-height:360px;max-height:520px;overflow:hidden;scroll-snap-align:start;position:relative;justify-content:flex-end;gap:9px;padding:22px 17px;border-radius:0;border:1px solid #55534c;background:linear-gradient(165deg,#2b2d33,#18191d);transition:flex-basis .28s,border-color .2s,background .2s;cursor:pointer}
+#catalog .course-tile:hover,#catalog .course-tile:focus-within,#catalog .course-tile.expanded{flex-basis:310px;border-color:var(--accent);background:linear-gradient(150deg,#39332b,#1c1d22)}
+#catalog .course-icon{font-size:54px;line-height:1;color:var(--accent);font-family:Georgia,serif;position:absolute;top:38px;left:24px}
+#catalog .card h3{font-size:24px;line-height:1.12;overflow-wrap:anywhere}
+#catalog .course-reveal{display:none}
+#catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal,#catalog .course-tile.expanded .course-reveal{display:flex;flex-direction:column;gap:12px}
+#catalog .course-reveal p{font-size:13px}
+#catalog .course-tile .details{max-height:165px;overflow-y:auto}
+#catalog .course-tile .details p{font-size:12px}
+#catalog .card button{border-top:1px solid #6a5c44}
+.card,.stat,.notice,.desk{border-color:#514a3f}
+.quarter{border-top-color:var(--accent)}
+@media(max-width:750px){.region-grid{grid-template-columns:1fr}.region-copy h2{max-width:none}.hero-inner{min-height:570px}.hero h1{font-size:clamp(56px,12vw,90px)}#catalog .course-tile{flex-basis:170px}#catalog .course-tile.expanded{flex-basis:280px}}
+@media(hover:none){#catalog .course-tile:first-child{flex-basis:280px}#catalog .course-tile:first-child .course-reveal{display:flex;flex-direction:column;gap:12px}}
+
+/* Northwest map spans the entire page beneath content. */
+body{position:relative;background:#17191d}
+.site-topography{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#17191d}
+.site-topography svg{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:max(100vw,1150px);height:auto;opacity:.68}
+header{background:#17191df2}
+.section{background:rgba(19,21,25,.82)!important;backdrop-filter:blur(1px)}
+.region-section{background:rgba(19,21,25,.25)!important;min-height:230px}
+.region-grid{grid-template-columns:1fr}
+.region-copy{max-width:650px}
+#catalog{background:rgba(20,21,25,.90)!important}
+.course-gallery-shell{display:flex;align-items:center;gap:10px}
+#catalog .courses{flex:1;min-width:0;display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:thin}
+#catalog .course-tile{flex:0 0 182px;min-height:355px;scroll-snap-align:start}
+#catalog .course-tile:hover,#catalog .course-tile:focus-within,#catalog .course-tile.expanded{flex-basis:310px}
+.gallery-arrow{flex:0 0 38px;height:48px;background:#25282ccc;border:1px solid #9c865a;color:#e4d5b8;font-size:30px;cursor:pointer}
+.gallery-arrow:hover{background:#443a2c}
+#catalog .course-tile .course-reveal{display:none}
+#catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal,#catalog .course-tile.expanded .course-reveal{display:flex}
+@media(max-width:700px){.gallery-arrow{flex-basis:30px}.course-gallery-shell{gap:4px}#catalog .course-tile{flex-basis:160px}#catalog .course-tile.expanded{flex-basis:275px}.site-topography svg{width:1150px;left:62%}}
+
+/* OWNER SCHOOL COLORS. Edit --accent to change entire website.
+ burnt orange #bd5a22; antique gold #b89552; oxblood #84333b; deep purple #70408c */
+:root{--accent:#bd5a22;--accentdark:#bd5a22;--accent-line:color-mix(in srgb,var(--accent) 68%,#272727)}
+.academy-crest{display:block;overflow:visible;flex-shrink:0}
+.crest-small{width:52px;height:59px}.crest-large{width:192px;height:217px;filter:drop-shadow(0 15px 15px #0009)}
+.site-topography{background-color:#17191d;background-image:linear-gradient(#111318b9,#111318e0),url("https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_northwest-relief.png");background-position:center;background-repeat:no-repeat;background-size:cover}
+.site-topography svg{opacity:.17}
+.section{background:rgba(18,20,24,.72)!important;border-bottom:3px solid var(--accent-line)!important}
+#catalog{background:rgba(18,20,24,.86)!important}
+.region-section{background:rgba(18,20,24,.38)!important;border-top:6px solid var(--accent)!important}
+header{border-bottom:3px solid var(--accent-line)}
+.card,.stat,.notice,.desk,.quarter{border:1px solid var(--accent-line)!important;box-shadow:inset 4px 0 0 color-mix(in srgb,var(--accent) 24%,transparent)}
+#catalog .course-tile{border-color:var(--accent-line)!important}
+#catalog .course-tile:hover,#catalog .course-tile:focus-within,#catalog .course-tile.expanded{border-color:var(--accent)!important;box-shadow:inset 6px 0 0 var(--accent)}
+.gallery-arrow,.tag,.chip{border-color:var(--accent-line)}
+.chip.selected,.btn{background:var(--accent);border-color:var(--accent)}
+.hero-controls button[aria-pressed=true]{background:var(--accent)}
+.quarter{border-top:5px solid var(--accent)!important}
+@media(max-width:850px){.hero-mark .crest-large{transform:scale(.75)}}
+
+/* Layout-only experiment: preserve all existing copy, fonts, crest and palette. */
+#catalog .course-gallery-shell{display:block;overflow:visible}
+#catalog .gallery-arrow{display:none}
+#catalog .courses{display:grid;overflow:visible;scroll-snap-type:none;align-items:start;gap:12px;padding:10px 0 20px;}
+#catalog .course-tile{display:flex;position:relative;min-width:0;min-height:0;max-height:none;overflow:visible;justify-content:flex-start;gap:10px;padding:16px;transition:transform .18s,border-color .18s,background .18s;scroll-snap-align:none;}
+#catalog .course-icon{position:static;flex:none;display:block;line-height:1;margin:0 0 8px;font-size:40px;}
+#catalog .course-tile .code{display:block;overflow-wrap:anywhere;line-height:1.5;}
+#catalog .course-tile h3{overflow-wrap:anywhere;line-height:1.2;}
+#catalog .course-tile .course-reveal,#catalog .course-tile:first-child .course-reveal,#catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal{display:none;}
+#catalog .course-tile.expanded .course-reveal{display:flex;flex-direction:column;gap:12px;}
+#catalog .course-tile .details{max-height:none;overflow:visible;}
+#catalog .course-tile .details p{margin:0 0 12px;}
+#catalog .course-tile .course-reveal p{flex:none;}
+#catalog .course-tile:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+@media(hover:hover) and (pointer:fine){#catalog .course-tile:hover .course-reveal,#catalog .course-tile:focus-within .course-reveal{display:flex;flex-direction:column;gap:12px}#catalog .course-tile:hover{transform:translateY(-5px)}}
+@media(max-width:620px){header{position:relative}}
+@media(prefers-reduced-motion:reduce){#catalog .course-tile{transition:none}}
+
+#catalog .courses{grid-template-columns:repeat(5,minmax(0,1fr));}
+#catalog .course-tile{min-height:190px;}
+#catalog .course-tile:nth-child(5n+2),#catalog .course-tile:nth-child(5n+4){margin-top:12px;}
+#catalog .course-tile:nth-child(5n+3){margin-top:24px;}
+@media(max-width:1000px){#catalog .courses{grid-template-columns:repeat(3,minmax(0,1fr));}#catalog .course-tile:nth-child(n){margin-top:0;}}
+@media(max-width:620px){#catalog .courses{grid-template-columns:1fr;gap:10px;}#catalog .course-tile:nth-child(n){margin:0;min-height:0;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:12px;row-gap:5px;padding:14px 15px;}#catalog .course-icon{grid-column:1;grid-row:1/span 2;align-self:center;font-size:33px;margin:0;}#catalog .course-tile .code,#catalog .course-tile h3{grid-column:2;}#catalog .course-tile .course-reveal{grid-column:1/-1;padding-top:12px;}#catalog .course-tile h3{font-size:23px;}}
+
+/* Photo-forward welcome, compact wave, layout only */
+.hero{background:#17191d;isolation:isolate;overflow:hidden}
+.hero-slides{z-index:-2;left:30%;right:0;top:0;bottom:0}
+.hero-slide{background-position:center 53%;}
+.hero::before{z-index:-1;background:linear-gradient(90deg,#17191d 0%,#17191d 28%,rgba(23,25,29,.86) 36%,rgba(23,25,29,.24) 61%,transparent 100%)}
+.hero-inner{min-height:600px;grid-template-columns:1fr .65fr;padding-top:65px;padding-bottom:128px;align-items:center}
+.hero-inner>div:first-child{max-width:580px}
+.hero-mark{justify-content:flex-end;align-self:start;padding-top:0}
+.hero-mark .crest-large{width:105px;height:auto;transform:none}
+.hero-controls{position:absolute;right:26px;bottom:24px;gap:8px;max-width:calc(100% - 52px);align-items:center}
+.hero-controls .slide-dot{position:relative;width:104px;height:68px;padding:0;overflow:hidden;line-height:1;border:2px solid #ffffff70;background:#17191d;color:white}
+.hero-controls .slide-dot img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-controls .slide-dot span{position:absolute;bottom:3px;left:5px;background:#111b;color:#fff;padding:4px 6px}
+.hero-controls .slide-dot[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.hero-controls #slidePrev,.hero-controls #slideNext,.hero-controls #slidePause{height:42px;min-width:32px;padding:4px 8px}
+#catalog{position:relative;z-index:2;backdrop-filter:none}
+#catalog .courses{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start;overflow:visible;padding:8px 0 36px}
+#catalog .course-tile:nth-child(n){display:block;min-height:0;padding:0;max-height:none;overflow:visible;transform:none;box-shadow:none;cursor:default;margin:0;border:0!important;background:none;position:relative;}
+#catalog .course-tile:nth-child(5n+2),#catalog .course-tile:nth-child(5n+4){margin-top:12px}
+#catalog .course-tile:nth-child(5n+3){margin-top:24px}
+#catalog .course-tile .course-trigger{display:block;width:100%;height:76px;padding:10px 12px;background:var(--panel);border:1px solid var(--accent-line);border-left:4px solid var(--accent-line);color:var(--text);text-align:left;text-transform:none;letter-spacing:normal;font-weight:inherit;cursor:pointer}
+#catalog .course-trigger-title{font:inherit;font-family:Georgia,serif;font-size:18px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#catalog .course-tile .course-popup{display:none;position:absolute;top:0;left:0;width: max(100%,290px);padding:18px;background:var(--panel);border:1px solid var(--accent);border-top:4px solid var(--accent);box-shadow:0 15px 35px #0009;z-index:5;}
+#catalog .course-tile:nth-child(5n+4) .course-popup,#catalog .course-tile:nth-child(5n+5) .course-popup{left:auto;right:0}
+#catalog .course-tile .course-popup .course-icon{position:static;float:none;margin:0 0 10px;line-height:1;display:block;}
+#catalog .course-tile .course-popup h3{font-size:24px;margin:7px 0 12px;}
+#catalog .course-tile .course-popup .course-reveal{display:flex;gap:12px;flex-direction:column}
+#catalog .course-tile.expanded{z-index:8}
+#catalog .course-tile.expanded .course-popup{display:block}
+#catalog .course-tile .course-popup .details{max-height:none;overflow:visible}
+#catalog .course-tile .course-popup .details:not(.open){display:none}
+#catalog .course-tile .course-popup .details.open{display:block}
+#catalog .course-tile .course-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(hover:hover) and (pointer:fine) and (min-width:701px){#catalog .course-tile:hover,#catalog .course-tile:focus-within{z-index:9}#catalog .course-tile:hover .course-popup,#catalog .course-tile:focus-within .course-popup{display:block}#catalog .course-tile:not(.expanded) .course-popup{top:calc(100% - 1px)}#catalog .course-tile.expanded .course-popup{top:calc(100% - 1px)}}
+@media(max-width:1000px){#catalog .courses{grid-template-columns:repeat(3,minmax(0,1fr))}#catalog .course-tile:nth-child(n){margin:0}#catalog .course-tile:nth-child(n) .course-popup{left:0;right:auto}#catalog .course-tile:nth-child(3n) .course-popup{left:auto;right:0}}
+@media(max-width:700px){.hero-slides{left:0;right:0;top:0;height:320px;bottom:auto}.hero-slide{background-position:center 52%}.hero::before{background:linear-gradient(180deg,transparent 0,transparent 200px,#17191d 320px,#17191d 100%)}.hero-inner{display:flex;flex-direction:column;gap:0;padding-top:340px;padding-bottom:28px;min-height:0;position:static;align-items:stretch}.hero-mark{position:absolute;top:14px;right:18px;display:block;padding:0}.hero-mark .crest-large{width:65px;height:auto;transform:none}.hero-controls{position:absolute;left:12px;right:12px;top:258px;bottom:auto;justify-content:center;gap:5px;max-width:none}.hero-controls .slide-dot{width:54px;height:45px;flex:1;max-width:80px}.hero-controls #slidePrev,.hero-controls #slideNext,.hero-controls #slidePause{height:36px;min-width:25px;padding:2px 4px}.hero h1{margin-top:10px}.hero p{margin-top:0}.hero-inner>div:first-child{max-width:none}#catalog .courses{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding-bottom:8px}#catalog .course-tile:nth-child(n){margin:0;display:block}#catalog .course-tile .course-trigger{height:72px}#catalog .course-tile.expanded{grid-column:1/-1}#catalog .course-tile.expanded .course-popup{position:static;width:100%;margin-top:5px;box-shadow:none}#catalog .course-tile .course-popup .course-icon{font-size:33px}}
+@media(max-width:700px){header .nav{padding-left:18px;padding-right:18px}.hero .hero-inner{padding-left:18px;padding-right:18px}}
+@media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Welcome background refinement — layout only. */
+.hero{background:#17191d;isolation:isolate;overflow:hidden}
+.hero-slides{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+.hero-slide{background-size:cover;background-position:center 52%}
+.hero::before{background:linear-gradient(90deg,rgba(13,14,17,.79) 0%,rgba(13,14,17,.57) 37%,rgba(13,14,17,.16) 76%,rgba(13,14,17,.08) 100%);z-index:-1}
+.hero-inner{min-height:clamp(560px,76vh,820px);padding-top:65px;padding-bottom:65px;align-items:center}
+.hero-mark{align-self:start}
+.site-topography{background-image:linear-gradient(#111318b0,#111318c9),url("https://upload.wikimedia.org/wikipedia/commons/a/a9/Pacific_northwest-relief.png");background-position:center bottom;background-size:cover}
+.site-topography svg{opacity:.52}
+.section,#catalog{background:rgba(18,20,24,.58)!important;backdrop-filter:none}
+.region-section{background:rgba(18,20,24,.34)!important}
+footer{background:rgba(18,20,24,.64)}
+@media(max-width:700px){.hero-slides{inset:0;width:100%;height:100%}.hero-slide{background-position:center center}.hero::before{background:linear-gradient(180deg,rgba(10,12,14,.07) 0%,rgba(10,12,14,.12) 24%,rgba(10,12,14,.62) 52%,rgba(10,12,14,.85) 100%)}.hero-inner{min-height:clamp(620px,85svh,850px);display:flex;justify-content:flex-end;align-items:stretch;padding-top:265px;padding-bottom:40px}.hero-mark{position:absolute;top:14px;right:18px}.hero-inner>div:first-child{max-width:none}.hero h1{text-shadow:0 2px 16px #0009}.hero p{text-shadow:0 1px 8px #000b}}
+@media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Refresh-only welcome: exactly one photo remains visible. */
+.hero-slide{display:none;transition:none!important}
+.hero-slide.is-active{display:block;opacity:1}
+</style></head><body><div class="site-topography" aria-hidden="true"><svg viewBox="0 0 700 470" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><pattern id="topo" width="175" height="100" patternUnits="userSpaceOnUse"><path d="M-40 75 Q 25 -20 105 34 T 215 10 M-50 100 Q 35 10 110 60 T 220 35 M-40 128 Q 30 40 100 90 T 215 60 M-40 45 Q 15 -45 95 8 T 220 -10" fill="none" stroke="#b69a5e" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
+<rect width="700" height="470" fill="url(#topo)"/>
+<path d="M130 60 L450 60 L450 238 L129 238 L121 188 L133 145 L122 107 Z" fill="#bda05c" fill-opacity=".065" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M129 239 L450 239 L448 405 L105 405 L121 346 L116 303 Z" fill="#bda05c" fill-opacity=".04" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M451 75 L497 79 L500 116 L522 130 L512 172 L543 193 L540 226 L558 263 L560 405 L449 405 L450 240 Z" fill="#bda05c" fill-opacity=".06" stroke="#aa955f" stroke-width="1.4"/>
+<path d="M129 61 Q116 85 125 110 T120 165 T130 239" stroke="#c6b98c" stroke-width="2" fill="none"/>
+<g fill="#c8c0ac" font-family="Arial,sans-serif" letter-spacing="4" font-size="16"><text x="250" y="162">WASHINGTON</text><text x="250" y="329">OREGON</text><text x="479" y="315" transform="rotate(-90 479 315)">IDAHO</text></g>
+<g stroke="#d2ad62" fill="#d2ad62"><circle cx="425" cy="192" r="5"/><circle cx="461" cy="196" r="5"/><path d="M425 192 L461 196" stroke-dasharray="3 5" stroke-width="1.3"/></g>
+<g fill="#f6ebd5" font-size="14" font-family="Arial,sans-serif"><text x="353" y="182">Spokane</text><text x="469" y="185">Coeur d'Alene</text></g>
+<g fill="#d2ad62" font-size="10" letter-spacing="3" font-family="Arial,sans-serif"><text x="38" y="32">PACIFIC NORTHWEST</text><text x="38" y="452">WASHINGTON / IDAHO / OREGON</text></g>
+</svg></div><header><div class="wrap nav"><a class="brand" href="#campus"><svg class="academy-crest crest-small" viewBox="0 0 200 220" role="img" aria-label="DA shield crest"><defs><clipPath id="crestClip"><path d="M100 2 L198 20 L198 145 Q195 190 100 218 Q5 190 2 145 L2 20 Z"/></clipPath></defs><g clip-path="url(#crestClip)"><rect width="200" height="220" fill="#0b0b0b"/><path d="M200 20 L200 220 L0 220 Z" fill="var(--accent)"/><text x="9" y="104" font-family="Arial,Helvetica,sans-serif" font-size="108" font-weight="900" fill="var(--accent)">D</text><text x="106" y="187" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="#0b0b0b">A</text></g></svg><div><b>DADDY'S ACADEMY</b><small>Est. in mischief · The Professor's campus</small></div></a><nav class="navlinks" aria-label="Main navigation"><a href="#campus">Campus</a><a href="#catalog">Catalog</a><a href="#year">Academic Year</a><a href="#desk">Student Desk</a><a href="#handbook">Handbook</a></nav></div></header>
+<main><section id="campus" class="hero">
+<div class="hero-slides" aria-hidden="true">
+<div class="hero-slide is-active" style="background-image:url(&quot;assets/academy-library.jpg&quot;)"></div>
+<div class="hero-slide" style="background-image:url(&quot;assets/academy-lounge.jpg&quot;)"></div>
+<div class="hero-slide" style="background-image:url(&quot;assets/academy-modern-study.jpg&quot;)"></div>
+<div class="hero-slide" style="background-image:url(&quot;assets/academy-campus.jpg&quot;)"></div>
+</div>
+<script>
+(function(){
+  // One welcome photo per page load, following the asset order above.
+  const slides=Array.from(document.querySelectorAll('#campus .hero-slide'));
+  if(!slides.length)return;
+  const key='academy-welcome-last-photo';
+  let store=null,last=-1;
+  for(const name of ['localStorage','sessionStorage']){
+    try{const candidate=window[name];const saved=candidate.getItem(key);candidate.setItem(key,saved===null?'-1':saved);store=candidate;last=saved===null?-1:Number(saved);break;}catch(e){}
+  }
+  const current=Number.isInteger(last)&&last>=0&&last<slides.length?(last+1)%slides.length:0;
+  slides.forEach((slide,i)=>slide.classList.toggle('is-active',i===current));
+  if(store){try{store.setItem(key,String(current));}catch(e){}}
+})();
+</script>
+<div class="wrap hero-inner"><div><div class="eyebrow">An institution of delightful trouble</div><h1>Class is<br><em>in session.</em></h1><p>For the curious, the clever, and the wonderfully difficult. An intimate academy for playful lessons, shared challenges, gold stars, and memorable promotions.</p><div class="actions"><a class="btn" href="#catalog">Explore the curriculum</a><a class="btn secondary" href="#desk">Visit student desk</a></div></div><div class="hero-mark"><svg class="academy-crest crest-large" viewBox="0 0 200 220" role="img" aria-label="DA shield crest"><defs><clipPath id="crestClip"><path d="M100 2 L198 20 L198 145 Q195 190 100 218 Q5 190 2 145 L2 20 Z"/></clipPath></defs><g clip-path="url(#crestClip)"><rect width="200" height="220" fill="#0b0b0b"/><path d="M200 20 L200 220 L0 220 Z" fill="var(--accent)"/><text x="9" y="104" font-family="Arial,Helvetica,sans-serif" font-size="108" font-weight="900" fill="var(--accent)">D</text><text x="106" y="187" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="#0b0b0b">A</text></g></svg></div></div></section>
+<section class="section"><div class="wrap"><div class="eyebrow">Welcome to campus</div><h2>Good students. Better troublemakers.</h2><p class="lead">The Academy is an ongoing, mutually chosen roleplay—not a race to graduation. Lessons are invitations, challenges are negotiated, and even the Professor has homework. Earned recognition matters. So does knowing when to put the books away.</p><div class="stats"><div class="stat"><strong>10</strong><small>Preview courses</small></div><div class="stat"><strong>4</strong><small>Academic quarters</small></div><div class="stat"><strong>∞</strong><small>Reasons to return</small></div></div></div></section>
+<section class="section region-section" aria-label="Pacific Northwest region">
+<div class="wrap region-grid"><div class="region-copy"><div class="eyebrow">Beyond campus</div>
+<h2>Connected across the Northwest.</h2>
+<p class="lead">The Academy has room for curious minds, wherever they happen to be.</p></div>
+</div></section>
+<section id="catalog" class="section"><div class="wrap"><div class="row"><div><div class="eyebrow">Office of the registrar</div><h2>Course catalog</h2><p class="lead">Tap a course to preview its challenge, extra credit, and lesson objective. Catalog entries are proposals unless individually agreed.</p></div><span class="tag idea">Preview edition · 2026</span></div><div class="filters" id="filters"></div><div class="course-gallery-shell"><button class="gallery-arrow" id="galleryPrev" type="button" aria-label="Scroll courses left">‹</button><div class="courses" id="courses" aria-label="Horizontal course gallery"></div><button class="gallery-arrow" id="galleryNext" type="button" aria-label="Scroll courses right">›</button></div></div></section>
+<section id="year" class="section"><div class="wrap"><div class="eyebrow">A lifetime of electives</div><h2>The academic year</h2><p class="lead">Four seasonal themes, with no mandatory timeline. Students can revisit favorite courses, choose new electives, and celebrate each completed chapter.</p><div class="quarters"><div class="quarter"><small>Fall term</small><h3>Foundations & Rituals</h3><p>Agreements, greetings, tiny traditions, and first gold stars.</p></div><div class="quarter"><small>Winter term</small><h3>Communication & Etiquette</h3><p>Listening, noticing, asking, and playful accountability.</p></div><div class="quarter"><small>Spring term</small><h3>Physical Education</h3><p>Movement, feedback, and mutually chosen experiences.</p></div><div class="quarter"><small>Summer term</small><h3>Electives & Honors</h3><p>Creative challenges, reflection, recognition, and celebrations.</p></div></div></div></section>
+<section id="desk" class="section"><div class="wrap"><div class="eyebrow">Student affairs</div><h2>The student desk</h2><p class="lead">Explore the Academy’s traditions, lessons, and possibilities. Individual assignments and progress remain private.</p><div class="desk"><div class="deskgrid"><div><h3>Welcome, student.</h3><p>Begin with the foundations, explore the catalog, and choose the lessons that make sense together.</p><div class="notice"><strong>Enrollment:</strong> Each student’s course of study is personal, collaborative, and agreed upon together.</div></div><div><h3>A note from the Professor</h3><p>Recognition isn't just a score. Gold stars, praise, keepsakes, and promotions are meaningful because they celebrate effort and connection.</p></div></div></div></div></section>
+<section id="handbook" class="section"><div class="wrap"><div class="eyebrow">The Academy code</div><h2>The student handbook</h2><p class="manifesto">“Every good student starts somewhere. Even the feral ones.”</p><div class="deskgrid" style="margin-top:30px"><div class="notice"><strong>Consent is the prerequisite.</strong><p>Every challenge, title, ritual, or reward is mutually chosen. Students can pause, decline, or renegotiate without losing standing.</p></div><div class="notice"><strong>The Professor has standards, too.</strong><p>Clear instructions, thoughtful recognition, reliable follow-through, and accountability are part of the role. Real relationship concerns stay outside playful grading.</p></div></div></div></section>
+</main><footer><div class="wrap">DADDY'S ACADEMY · Curiosity encouraged. Mischief expected.</div></footer>
+<script>
+const data=[
+{code:'101',title:'Following Directions',dept:'Foundations',desc:'Every good student starts somewhere. Even the feral ones.',status:'Foundations',challenge:'A clearly agreed small assignment with a realistic deadline; a creative directions lab could involve drawing or assembly with the roles reversed.',extra:'Explain the instruction back in your own words.',goal:'Clarity, follow-through, and knowing how to ask for an exception.'},
+{code:'102',title:'Forms of Address',dept:'Foundations',desc:'Titles, greetings, and the art of asking nicely.',challenge:'Try on playful titles and decide together what feels natural.',extra:'Invent a greeting that makes both of you smile.',goal:'Negotiate rituals without assuming agreement.'},
+{code:'103',title:'Listening & Remembering',dept:'Foundations',desc:'Because “I forgot” is not a study strategy.',challenge:'Remember three preferences of the Professor; then test the Professor on three of yours.',extra:'Notice and recall one new detail.',goal:'Mutual attention and appreciation.'},
+{code:'ETQ 101',title:'Respect & Accountability',dept:'Communication',desc:'The art of being a well-mannered menace.',challenge:'Roleplay a playful misunderstanding and practice a graceful reset.',extra:'Offer a thoughtful repair idea.',goal:'Distinguish teasing from genuine conflict and make room for honest needs.'},
+{code:'201',title:'Brat Management',dept:'Mischief',desc:'Difficult students encouraged. Attitude expected.',challenge:'Create a mischievous challenge with agreed boundaries and a clear pause signal.',extra:'Surprise the Professor with creative, harmless trouble.',goal:'Keep play playful, safe, and mutually enjoyable.'},
+{code:'202',title:'Advanced Mischief',dept:'Mischief',desc:'For students who know the rules and still choose chaos.',challenge:'Co-design a themed date, game, or playful test.',extra:'Write your own extra-credit prompt.',goal:'Creativity, collaboration, and shared delight.'},
+{code:'COM 101',title:'The Art of Listening',dept:'Communication',desc:'A pop quiz for both sides of the desk.',challenge:'Trade three preferences each, then quiz one another.',extra:'Make a tiny gesture based on something remembered.',goal:'Reciprocal attentiveness rather than one-sided evaluation.'},
+{code:'PE 101',title:'Movement & Awareness',dept:'Physical Education',desc:'The most enjoyable classes involve participation.',challenge:'Try a mutually comfortable movement or partner-coordination activity.',extra:'Lead a short stretch or dance break.',goal:'Awareness, comfort, and feedback.'},
+{code:'PE 102',title:'Sensation & Feedback',dept:'Physical Education',desc:'A lesson in noticing and communicating.',challenge:'Agree on a low-stakes sensory activity and share what you liked or disliked.',extra:'Design a simple comfort check-in.',goal:'Communicating preferences and stopping when desired.'},
+{code:'401',title:'Scene Planning Studio',dept:'Advanced',desc:'Good adventures begin with a good plan.',challenge:'Co-create a fictional scene outline, including limits, pause cues, and aftercare preferences.',extra:'Plan a debrief over a favorite snack.',goal:'Shared expectations, preparation, and thoughtful reflection.'}
+];
+let filter='All';const categories=['All','Foundations','Communication','Mischief','Physical Education','Advanced'];
+const f=document.getElementById('filters'),c=document.getElementById('courses');
+const courseIcons={'101':'➜','102':'♧','103':'◉','ETQ 101':'♜','201':'⚑','202':'✧','COM 101':'◎','PE 101':'↗','PE 102':'◇','401':'▱'};
+function closeTile(tile){tile.classList.remove('expanded');tile.querySelector('.course-trigger').setAttribute('aria-expanded','false');const b=tile.querySelector('.course-popup button');b.nextElementSibling.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='View course details +';}
+function render(){
+ f.innerHTML=categories.map(x=>`<button class="chip ${filter===x?'selected':''}" data-filter="${x}">${x}</button>`).join('');
+ c.innerHTML=data.filter(x=>filter==='All'||x.dept===filter).map((x,i)=>`<article class="card course-tile">
+ <button type="button" class="course-trigger" aria-expanded="false" aria-controls="course-popup-${i}"><span class="course-trigger-title">${x.title}</span></button>
+ <div class="course-popup" id="course-popup-${i}">
+ <div class="course-icon" aria-hidden="true">${courseIcons[x.code]||'✦'}</div>
+ <span class="code">${x.code} / ${x.dept.toUpperCase()}</span>
+ <h3>${x.title}</h3>
+ <div class="course-reveal"><p>${x.desc}</p><span class="tag ${x.status?'':'idea'}">${x.status||'Elective'}</span>
+ <button type="button" aria-expanded="false">View course details +</button>
+ <div class="details"><p><b>Challenge:</b> ${x.challenge}</p><p><b>Extra credit:</b> ${x.extra}</p><p><b>Lesson objective:</b> ${x.goal}</p></div></div></div></article>`).join('');
+ f.querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;render()});
+ c.querySelectorAll('.course-tile').forEach(tile=>{
+ const trigger=tile.querySelector('.course-trigger'),b=tile.querySelector('.course-popup button');
+ trigger.onclick=()=>{const was=tile.classList.contains('expanded');c.querySelectorAll('.course-tile.expanded').forEach(closeTile);if(!was){tile.classList.add('expanded');trigger.setAttribute('aria-expanded','true')}};
+ tile.addEventListener('keydown',e=>{if(e.key==='Escape'){closeTile(tile);trigger.blur();}});
+ b.onclick=()=>{tile.classList.add('expanded');trigger.setAttribute('aria-expanded','true');const d=b.nextElementSibling;const open=d.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'Close course details −':'View course details +'};
+ });
+}render();
+document.addEventListener('click',e=>{if(!e.target.closest('.course-tile'))c.querySelectorAll('.course-tile.expanded').forEach(closeTile)});
+document.getElementById('galleryPrev').addEventListener('click',()=>c.scrollBy({left:-330,behavior:'smooth'}));
+document.getElementById('galleryNext').addEventListener('click',()=>c.scrollBy({left:330,behavior:'smooth'}));
+</script></body></html>
