@@ -175,6 +175,10 @@ header{border-bottom:3px solid var(--accent-line)}
 footer{background:rgba(18,20,24,.64)}
 @media(max-width:700px){.hero-slides{inset:0;width:100%;height:100%}.hero-slide{background-position:center center}.hero::before{background:linear-gradient(180deg,rgba(10,12,14,.07) 0%,rgba(10,12,14,.12) 24%,rgba(10,12,14,.62) 52%,rgba(10,12,14,.85) 100%)}.hero-inner{min-height:clamp(620px,85svh,850px);display:flex;justify-content:flex-end;align-items:stretch;padding-top:265px;padding-bottom:40px}.hero-mark{position:absolute;top:14px;right:18px}.hero-inner>div:first-child{max-width:none}.hero h1{text-shadow:0 2px 16px #0009}.hero p{text-shadow:0 1px 8px #000b}}
 @media(prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+/* Refresh-only welcome: exactly one photo remains visible. */
+.hero-slide{display:none;transition:none!important}
+.hero-slide.is-active{display:block;opacity:1}
 </style></head><body><div class="site-topography" aria-hidden="true"><svg viewBox="0 0 700 470" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs><pattern id="topo" width="175" height="100" patternUnits="userSpaceOnUse"><path d="M-40 75 Q 25 -20 105 34 T 215 10 M-50 100 Q 35 10 110 60 T 220 35 M-40 128 Q 30 40 100 90 T 215 60 M-40 45 Q 15 -45 95 8 T 220 -10" fill="none" stroke="#b69a5e" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
 <rect width="700" height="470" fill="url(#topo)"/>
@@ -194,6 +198,21 @@ footer{background:rgba(18,20,24,.64)}
 <div class="hero-slide" style="background-image:url(&quot;assets/academy-modern-study.jpg&quot;)"></div>
 <div class="hero-slide" style="background-image:url(&quot;assets/academy-campus.jpg&quot;)"></div>
 </div>
+<script>
+(function(){
+  // One welcome photo per page load, following the asset order above.
+  const slides=Array.from(document.querySelectorAll('#campus .hero-slide'));
+  if(!slides.length)return;
+  const key='academy-welcome-last-photo';
+  let store=null,last=-1;
+  for(const name of ['localStorage','sessionStorage']){
+    try{const candidate=window[name];const saved=candidate.getItem(key);candidate.setItem(key,saved===null?'-1':saved);store=candidate;last=saved===null?-1:Number(saved);break;}catch(e){}
+  }
+  const current=Number.isInteger(last)&&last>=0&&last<slides.length?(last+1)%slides.length:0;
+  slides.forEach((slide,i)=>slide.classList.toggle('is-active',i===current));
+  if(store){try{store.setItem(key,String(current));}catch(e){}}
+})();
+</script>
 <div class="wrap hero-inner"><div><div class="eyebrow">An institution of delightful trouble</div><h1>Class is<br><em>in session.</em></h1><p>For the curious, the clever, and the wonderfully difficult. An intimate academy for playful lessons, shared challenges, gold stars, and memorable promotions.</p><div class="actions"><a class="btn" href="#catalog">Explore the curriculum</a><a class="btn secondary" href="#desk">Visit student desk</a></div></div><div class="hero-mark"><svg class="academy-crest crest-large" viewBox="0 0 200 220" role="img" aria-label="DA shield crest"><defs><clipPath id="crestClip"><path d="M100 2 L198 20 L198 145 Q195 190 100 218 Q5 190 2 145 L2 20 Z"/></clipPath></defs><g clip-path="url(#crestClip)"><rect width="200" height="220" fill="#0b0b0b"/><path d="M200 20 L200 220 L0 220 Z" fill="var(--accent)"/><text x="9" y="104" font-family="Arial,Helvetica,sans-serif" font-size="108" font-weight="900" fill="var(--accent)">D</text><text x="106" y="187" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="#0b0b0b">A</text></g></svg></div></div></section>
 <section class="section"><div class="wrap"><div class="eyebrow">Welcome to campus</div><h2>Good students. Better troublemakers.</h2><p class="lead">The Academy is an ongoing, mutually chosen roleplay—not a race to graduation. Lessons are invitations, challenges are negotiated, and even the Professor has homework. Earned recognition matters. So does knowing when to put the books away.</p><div class="stats"><div class="stat"><strong>10</strong><small>Preview courses</small></div><div class="stat"><strong>4</strong><small>Academic quarters</small></div><div class="stat"><strong>∞</strong><small>Reasons to return</small></div></div></div></section>
 <section class="section region-section" aria-label="Pacific Northwest region">
@@ -245,19 +264,4 @@ function render(){
 document.addEventListener('click',e=>{if(!e.target.closest('.course-tile'))c.querySelectorAll('.course-tile.expanded').forEach(closeTile)});
 document.getElementById('galleryPrev').addEventListener('click',()=>c.scrollBy({left:-330,behavior:'smooth'}));
 document.getElementById('galleryNext').addEventListener('click',()=>c.scrollBy({left:330,behavior:'smooth'}));
-</script><script>
-(function(){
-const slides=[...document.querySelectorAll('.hero-slide')];
-if(!slides.length)return;
-const key='academy-welcome-last-photo';
-let last=-1;
-try {const saved=localStorage.getItem(key); if(saved!==null)last=Number(saved);} catch(e){}
-let current=Number.isInteger(last)&&last>=0&&last<slides.length?(last+1)%slides.length:Math.floor(Math.random()*slides.length);
-function show(n){current=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('is-active',i===current));try{localStorage.setItem(key,String(current));}catch(e){}}
-show(current);
-const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
-let timer;
-function sync(){clearInterval(timer);if(!motion.matches&&!document.hidden)timer=setInterval(()=>show(current+1),6500);}
-motion.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);sync();
-})();
 </script></body></html>
