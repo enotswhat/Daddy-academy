@@ -1,8 +1,4 @@
-# Daddy's Academy — Northwest Theme
-Upload index.html and the complete assets folder to your GitHub Pages repository root.
-School colors: edit `--accent` in index.html under `OWNER SCHOOL COLORS`.
-Burnt orange #bd5a22 (default); antique gold #b89552; oxblood #84333b; deep purple #70408c.
-No public color picker. The accent changes the crest, borders, cards and buttons.
-Map: public-domain `Pacific_northwest-relief.png` by Qyd, from Wikimedia Commons, with a locally embedded decorative fallback. Source: https://commons.wikimedia.org/wiki/File:Pacific_northwest-relief.png
-The four user-supplied header photos remain in the carousel.
-Existing course copy and lesson details are unchanged.
+# Daddy’s Academy — Welcome Background
+Upload index.html and assets/ to the existing GitHub Pages root. If all four photos are already present, replace index.html only.
+The header uses all four existing user-provided photos as noninteractive full-width backgrounds. The first photo differs from the last shown on the same browser using localStorage when available; the images advance every 6.5 seconds while the page is visible. Reduced-motion settings disable automatic rotation. No thumbnails, arrows, photo links, or pause buttons are displayed. Original page and course copy, fonts, crest, and palette are unchanged.
+The background under the header is the existing regional map, with a verified public-domain relief map URL and an embedded stylized fallback. Remote map source: https://commons.wikimedia.org/wiki/File:Pacific_northwest-relief.png (Qyd, USGS data). The map image could not be bundled because downloading was blocked in the build environment; the fallback works offline.
