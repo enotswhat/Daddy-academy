@@ -1,27 +1,32 @@
-# Daddy's Academy — Refresh-only welcome header
+# Daddy's Academy — Complete website package
 
-## Update GitHub Pages
+This archive includes the existing refresh-only website and all four welcome photographs. The HTML is unchanged from the previous refresh-only release.
 
-Replace `index.html` and `README.md` in the root of your existing repository and commit to the configured publishing branch (normally `main`). Do not delete or rename the existing `assets` folder. No new assets are required.
+## Upload to GitHub Pages
 
-GitHub Pages can take up to 10 minutes after a commit to publish changes. Check the repository's Actions tab for the latest Pages deployment; after it succeeds, open your site and use Ctrl+F5 on Windows to bypass cached files if necessary. If deployment fails, open the failed run to see the build error.
+1. Extract the ZIP on your computer. Do not upload the ZIP itself.
+2. Open your existing repository's Code tab, on the publishing branch (normally `main`).
+3. At the repository root, choose Add file → Upload files. Drag the extracted `index.html`, `README.md`, and the `assets` folder into the upload area. Do not drag the outer extracted folder; the files must be at the root.
+4. Verify the upload lists the following exact paths, then commit the changes:
 
-Official instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+```
+index.html
+README.md
+assets/academy-library.jpg
+assets/academy-lounge.jpg
+assets/academy-modern-study.jpg
+assets/academy-campus.jpg
+```
 
-## Welcome photographs
+If GitHub does not preserve the folder when uploading, open or create the lowercase `assets` folder in the repository and upload the four JPGs into that folder. Upload the HTML and README at the root, not inside `assets`.
 
-The welcome header selects exactly one full-width background on each page load and holds that image until the next refresh or reopening. There is no slideshow timer, animation, gallery control, or thumbnail strip. The sequence is:
+5. Check Actions → pages build and deployment for the run associated with your newest commit. A successful deployment may take up to 10 minutes. Refresh the live site (Ctrl+F5 on Windows).
+6. Check that all four image URLs work directly: append each `assets/...jpg` path above to your website URL. If a direct URL returns 404, verify the published branch, folder, filename and capitalization.
 
-1. `assets/academy-library.jpg`
-2. `assets/academy-lounge.jpg`
-3. `assets/academy-modern-study.jpg`
-4. `assets/academy-campus.jpg`
-5. Repeat from the first image.
+## Photo behavior
 
-The browser remembers the last selected index via localStorage, falling back to sessionStorage if available. Each browser has its own sequence. If both forms of storage are blocked, the library is the fallback. All four file names are case-sensitive on GitHub Pages and must match the listed paths.
+Each page load selects the next photo in order: library → lounge → modern study → campus → library. The photo stays fixed until a refresh or reopening. No timed slideshow or clickable photo gallery. The browser remembers the last image using localStorage or sessionStorage. If both storage mechanisms are unavailable, the library remains the default.
 
 ## Unchanged
 
-The cascading course layout, scrolling, course wording and details, fonts, crest, color palette, navigation, and topographic map background remain unchanged. The existing external relief map and embedded decorative fallback remain in place.
-
-Only the two replacement files are provided in this update. Keep the existing photos in the repository.
+Course content, cascading cards, scrolling, fonts, crest, school colors, and map background remain unchanged. The topographic relief map remains an external image with an embedded decorative fallback; the four welcome photos are included locally.
