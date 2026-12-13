@@ -15,7 +15,7 @@ function doGet(e) {
     "google.script.run.withSuccessHandler(function(result){source.postMessage({kind:'scout-response',id:id,result:result},origin)})" +
     ".withFailureHandler(function(err){source.postMessage({kind:'scout-response',id:id,result:{ok:false,error:String(err.message||err)}},origin)})" +
     ".apiProxy({secret:e.data.secret,action:e.data.action,payload:e.data.payload||{}});" +
-    "});window.parent.postMessage({kind:'scout-ready'},'https://enotswhat.github.io');" +
+    "});window.top.postMessage({kind:'scout-ready'},'https://enotswhat.github.io');" +
     "</script>";
   return HtmlService.createHtmlOutput(html).setTitle('Concert Scout Gateway')
     .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
