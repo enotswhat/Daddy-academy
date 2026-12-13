@@ -119,7 +119,7 @@ function scoutStore_(items){
       if(!name||!/^\d{4}-\d{2}-\d{2}$/.test(date)||!city||!/^[A-Z]{2}$/.test(state)||!venue||!/^https:\/\//.test(url))
         throw Error('Event needs artist, YYYY-MM-DD date, city, state, venue and HTTPS source URL.');
       const key=scoutKey_({artist:name,date:date,city:city,venue:venue}),i=index[key],
-        old=i?rows[i-1]:[];
+        old=i?(rows[i-1]||[]):[];
       const next=[key,name,date,city,state,venue,'US',url,scoutText_(e.price),
         scoutText_(e.eventStatus)||'Scheduled',scoutText_(e.source)||'Public listing',
         scoutText_(e.checkedOn)||Utilities.formatDate(new Date(),'America/Los_Angeles','yyyy-MM-dd'),
